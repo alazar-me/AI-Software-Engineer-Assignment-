@@ -1,3 +1,28 @@
+## here is the step by step giude how to run the test locally and with docker
+
+## Running Tests Locally
+
+=> Create virtual environment: python -m venv venv
+
+=> Activate:
+-Linux/macOS: source venv/bin/activate
+
+    -Windows: venv\Scripts\activate
+
+=> Install dependencies: pip install -r requirements.txt
+
+=> Run tests: pytest -v
+you should see this on your terminal.
+![alt text](image.png)
+
+## Running Tests with Docker
+
+=> Build the image: docker build -t ai-assignment.
+
+=> Run tests: docker run --rm ai-assignment
+you should see this on your terminal
+![alt text](image-2.png)
+
 # AI Experts Assignment (Python)
 
 This assignment evaluates your ability to:
